@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá! 👋 Eu sou a Cibele Vieira
 
-<!--
-**cibelecpz/cibelecpz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Desenvolvedora Backend em formação
 
-Here are some ideas to get you started:
+Estou estudando desenvolvimento backend com foco em Python, APIs REST, banco de dados e automação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tenho experiência com vendas online, organização de pedidos, análise de custos e processos digitais. Estou construindo projetos práticos para desenvolver minhas habilidades e conquistar minha primeira oportunidade como desenvolvedora backend.
+
+---
+
+## 🚀 Tecnologias
+
+- Python
+- SQL
+- SQLite
+- Flask
+- FastAPI
+- Git
+- GitHub
+- APIs REST
+
+---
+
+## 📂 Projetos
+
+🔹 Sistema de Login
+
+🔹 API de Loja Online
+
+🔹 Controle Financeiro
+
+🔹 API de Reservas
+
+---
+
+## 🎯 Objetivo
+
+Busco uma oportunidade de estágio ou vaga júnior em desenvolvimento backend para colocar meus conhecimentos em prática e continuar evoluindo como desenvolvedora.
+
+---
+
+## 📫 Contato
+
+- LinkedIn: (adicionar depois)
+- Email: (adicionar depois)
