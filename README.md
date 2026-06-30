@@ -4,7 +4,7 @@
 
 Estou estudando desenvolvimento backend com foco em Python, APIs REST, banco de dados e automação.
 
-Tenho experiência com vendas online, organização de pedidos, análise de custos e processos digitais. Estou construindo projetos práticos para desenvolver minhas habilidades e conquistar minha primeira oportunidade como desenvolvedora backend.
+Tenho experiência profissional com vendas online e processos digitais. Atualmente estou direcionando minha carreira para o desenvolvimento backend, criando projetos práticos com Python, APIs REST e banco de dados para consolidar meus conhecimentos.
 
 ---
 
