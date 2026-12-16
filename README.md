@@ -1,6 +1,6 @@
 # Hi, I'm Cibele Vieira Czepurko 👋
 
-**AI Automation Specialist** based in São Paulo, Brazil. I build AI automations since 2023 and I'm the creator of **Órbita IA**, a WhatsApp AI customer-service SaaS for businesses such as clinics and auto repair shops.
+**AI Automation Specialist** based in São Paulo, Brazil. I build AI automations since 2023 and I'm the creator of **Órbita IA**, a multi-niche AI automation SaaS platform (Plataforma SaaS Multinicho de Automação Inteligente com IA) — a WhatsApp AI customer-service SaaS for businesses such as clinics and auto repair shops.
 
 I taught myself n8n on my own — through videos, Claude Code and ChatGPT — and built a production system with **46 n8n workflows** (main flow: 115 nodes), integrating the official Meta WhatsApp API, OpenAI, Google Calendar scheduling with automatic reminders, Asaas billing, Supabase/PostgreSQL, a Next.js dashboard, Docker and Cloudflare Tunnel.
 
@@ -24,7 +24,7 @@ Digital operations since 2013 — e-commerce on Mercado Livre (2013–present) a
 
 # Olá, eu sou Cibele Vieira Czepurko 👋
 
-**Especialista em Automação com IA**, de São Paulo. Trabalho com automação desde 2023 e sou criadora do **Órbita IA**, plataforma SaaS que automatiza atendimento no WhatsApp para empresas como clínicas e oficinas.
+**Especialista em Automação com IA**, de São Paulo. Trabalho com automação desde 2023 e sou criadora do **Órbita IA**, Plataforma SaaS Multinicho de Automação Inteligente com IA, plataforma SaaS que automatiza atendimento no WhatsApp para empresas como clínicas e oficinas.
 
 Aprendi n8n de forma autodidata — com vídeos, Claude Code e ChatGPT — e construí um sistema em produção com **46 workflows** (fluxo principal de 115 nós), API oficial do WhatsApp (Meta), OpenAI, Google Calendar, Asaas, Supabase, Docker e Cloudflare Tunnel.
 
